@@ -1,0 +1,93 @@
+# Python相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# uv相关
+.uv/
+
+# Playwright相关
+playwright-report/
+test-results/
+*.trace
+
+# IDE相关
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统相关
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+
+# 数据文件（根据plan.md）
+data/screenshots/*
+data/analysis_results/*
+data/temp/*
+!data/screenshots/.gitkeep
+!data/analysis_results/.gitkeep
+!data/temp/.gitkeep
+
+# 日志文件
+*.log
+logs/
+
+# 测试覆盖率
+coverage/
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# pyenv
+.python-version
+
+# pipenv
+Pipfile.lock
+
+# PEP 582
+__pypackages__/
+
+# Celery相关（阶段2可能用到，但暂时不需要）
+celerybeat-schedule
+celerybeat.pid
+
+# Redis相关（阶段2不需要，但预留）
+*.rdb
+
+# 临时文件
+*.temp
+*.tmp

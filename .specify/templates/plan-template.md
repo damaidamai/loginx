@@ -17,21 +17,30 @@
   the iteration process.
 -->
 
-**Language/Version**: [e.g., Python 3.11, Swift 5.9, Rust 1.75 or NEEDS CLARIFICATION]  
-**Primary Dependencies**: [e.g., FastAPI, UIKit, LLVM or NEEDS CLARIFICATION]  
-**Storage**: [if applicable, e.g., PostgreSQL, CoreData, files or N/A]  
-**Testing**: [e.g., pytest, XCTest, cargo test or NEEDS CLARIFICATION]  
-**Target Platform**: [e.g., Linux server, iOS 15+, WASM or NEEDS CLARIFICATION]
-**Project Type**: [single/web/mobile - determines source structure]  
-**Performance Goals**: [domain-specific, e.g., 1000 req/s, 10k lines/sec, 60 fps or NEEDS CLARIFICATION]  
-**Constraints**: [domain-specific, e.g., <200ms p95, <100MB memory, offline-capable or NEEDS CLARIFICATION]  
-**Scale/Scope**: [domain-specific, e.g., 10k users, 1M LOC, 50 screens or NEEDS CLARIFICATION]
+**Language/Version**: Python 3.11+ (backend), JavaScript/TypeScript (frontend)
+**Primary Dependencies**: 
+- Backend: uv for dependency management, pyproject.toml configuration
+- Frontend: pnpm for dependency management, package.json and pnpm-lock.yaml configuration  
+**Storage**: [if applicable, e.g., PostgreSQL, SQLite, files or N/A]  
+**Testing**: pytest with minimum 90% code coverage, TDD methodology  
+**Target Platform**: [e.g., Linux server, WASM or NEEDS CLARIFICATION]
+**Project Type**: [single/web - determines source structure]  
+**Performance Goals**: [domain-specific, e.g., 1000 req/s, or NEEDS CLARIFICATION]  
+**Constraints**: Code readability and best practices compliance, distinctive frontend design  
+**Scale/Scope**: [domain-specific, e.g., 10k users, or NEEDS CLARIFICATION]
 
-## Constitution Check
+## 宪法检查
 
-*GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
+*门禁：第0阶段研究前必须通过。第1阶段设计后重新检查。*
 
-[Gates determined based on constitution file]
+- ☐ 确认使用Python和uv依赖管理
+- ☐ 确认使用pnpm进行前端依赖管理
+- ☐ 代码遵循可读性和最佳实践标准
+- ☐ 前端设计避免通用AI美学，具有独特个性
+- ☐ 计划采用90%+覆盖率的测试驱动开发方法
+- ☐ 所有依赖在pyproject.toml中正确版本约束声明
+- ☐ 所有前端依赖在package.json中正确声明并使用pnpm-lock.yaml锁定
+- ☐ 所有文档和输出使用中文
 
 ## Project Structure
 
